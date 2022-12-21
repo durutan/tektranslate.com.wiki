@@ -1,0 +1,8 @@
+Welcome to the https-fullog.com wiki!
+Fulfillment hizmeti, [Fullog e-ticaret lojistiği depolama hizmeti](https://fullog.com/e-ticaret-lojistigi/), sipariş karşılama fulfillment uzmanınız; stoklarınızı alıyoruz, depoluyoruz, topluyoruz, paketliyoruz ve sizin adınıza teslimatını yapıyoruz.  Fullog'u bulduğuma çok sevindim. Onlar benim aradığım sipariş karşılama şirketi. 
+İşime ilk başladığımda, ürünlerimi müşterilere hızlı, doğru ve verimli bir şekilde ulaştırmama yardımcı olabilecek bir sipariş karşılama şirketi aradım. Her şeyin sorunsuz ilerlediğinden emin olmak için benimle birlikte çalışacak ve yol boyunca ortaya çıkan sorunları çözebilecek bir şirket bulmak benim için önemliydi.
+Fullog'un web sitesini buldum ve daha önce hizmetlerini kullanmış olan benimki gibi diğer işletmelerin yorumlarını okudum. Yorumların hepsi olumluydu ve işimi büyütmeme yardımcı olmakla gerçekten ilgileniyor gibiydiler.
+Onlarla telefonda konuştuktan sonra bizim için uygun olduklarını anladım. Başından sonuna kadar inanılmazlardı! Hiçbir sorun veya gecikme olmadan her şeyin sorunsuz ilerlemesini sağladılar! Herhangi bir konuda sorularınız veya endişeleriniz olursa her zaman hazırlar! Fullog'dan çok memnunum! 
+Bizim için hayat kurtarıcı oldunuz. E-ticaret lojistiği ve yerine getirme hizmetleriniz, lojistiğe değil işimize odaklanmamızı sağlıyor. Ekip her zaman sorularımızı yanıtlamaya hazır ve her zaman çok cana yakınlar. Hizmet kalitesi konusunda asla endişelenmemize gerek yok çünkü harika bir iş çıkarıyorsunuz; her şey her zaman ilk seferinde doğru yapılıyor.
+
+Envanterin taşınması söz konusu olduğunda arkamızı kollayan başka birinin olduğunu bilmek harika - biz sadece en iyi yaptığımız şeye odaklanabiliriz: işimizi yürütmek!
