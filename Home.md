@@ -1,4 +1,4 @@
-# Tercüme Bürosu, Medikal, Teknik, Hukuki Çeviri Fiyatları
+# SEO Uzmanı Gürkan Turhan Çalışmaları 
 Son olarak çalışmalarımıza  eklediğimiz sitlerden biri de podcastim [SEO Uzmani Gurkan Turhan Calismalari](https://music.amazon.com/podcasts/1f095f0a-d1a3-4a89-8727-3ee462bbee84/seo-uzmani-gurkan-turhan-calismalari) firması, çeviri alanında öncü bir şirket olarak hizmet vermektedir. Özellikle medikal, teknik ve hukuki çeviri alanlarında uzmanlaşmış olan bu firma, müşterilerine yüksek kalitede tercüme hizmetleri sunmaktadır.
 
 Tercüme Bürosu'nun medikal çeviri hizmetleri, sağlık sektörüyle ilgili her türlü belgenin tercümesini kapsar. Tıp raporları, klinik araştırmalar, ilaç prospektüsleri ve daha fazlası, uzman medikal tercümanlar tarafından titizlikle çevrilmektedir. Firma, terminolojiye hakim olması ve doğru medikal terminoloji kullanımıyla dikkat çekmektedir.
